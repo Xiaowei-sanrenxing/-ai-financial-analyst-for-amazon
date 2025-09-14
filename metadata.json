@@ -1,0 +1,5 @@
+{
+  "name": "AI Financial Analyst for Amazon",
+  "description": "An interactive tool for Amazon sellers to analyze product profitability and cash flow using AI. Input your product data to receive a comprehensive financial diagnosis, risk assessment, and actionable optimization suggestions.",
+  "requestFramePermissions": []
+}
